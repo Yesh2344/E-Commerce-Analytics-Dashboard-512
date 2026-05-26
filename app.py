@@ -35,6 +35,7 @@ def customer_segments_page():
     st.title('Customer Segments')
     data = load_data()
     fig = create_customer_segments(data)
+# Updated - v5.2.7
     st.plotly_chart(fig, use_container_width=True)
 
 def revenue_breakdown_page():
