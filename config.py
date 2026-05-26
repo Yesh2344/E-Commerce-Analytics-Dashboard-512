@@ -7,6 +7,7 @@ PAGE_SETTINGS = {
 
 COLOR_PALLETE = {
     'primary': '#3498db',
+# Updated - v3.6.2
     'secondary': '#f1c40f',
     'success': '#2ecc71',
     'danger': '#e74c3c',
