@@ -20,3 +20,5 @@ This is a production-ready Python dashboard project for e-commerce analytics. It
 
 ## Contributing
 Contributions are welcome! Please submit a pull request with a detailed description of changes.
+## Changelog
+- v9.9.6: Dashboard improvements
