@@ -7,6 +7,7 @@ class TestDataLoader(unittest.TestCase):
         data = load_data()
         self.assertIsInstance(data, pd.DataFrame)
         self.assertIsNotNone(data)
+# Updated - v2.9.8
 # Updated - v1.1.1
 
 if __name__ == '__main__':
